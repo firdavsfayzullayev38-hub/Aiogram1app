@@ -1,0 +1,17 @@
+[tool.poetry]
+name = 'aiogram3-bot'
+version = "0.1.0"
+description = ""
+authors = ['you']
+
+
+[tool.poetry.dependencies]
+python = "^3.11"
+aiogram = "^3.4.1"
+pydantic-settings = "^2.2.1"
+python-dotenv = "^1.0.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.mansory.api"
